@@ -39,7 +39,6 @@ button:disabled { cursor: default; opacity: .45; }
 .brand { display: inline-flex; gap: 10px; align-items: center; color: var(--ink); font-weight: 600; text-decoration: none; min-width: 0; }
 .brand-copy { display: grid; line-height: 1.2; }
 .brand-copy strong { color: var(--blue); }
-.brand-copy small { color: var(--muted); font-size: .76rem; font-weight: 550; }
 .brand-mark { display: grid; place-items: center; width: 32px; height: 32px; color: white; background: var(--blue); border-radius: 7px; font: italic 1.25rem var(--serif); }
 .home-link, .text-link { font-weight: 650; text-underline-offset: .22em; }
 .home-link { font-size: .9rem; }
@@ -200,7 +199,6 @@ dialog p { margin: 7px 0 15px; color: var(--muted); }
   .brand { gap: 8px; }
   .brand-mark { width: 30px; height: 30px; }
   .brand-copy strong { font-size: .9rem; }
-  .brand-copy small { font-size: .7rem; }
   .home-link { font-size: .82rem; }
   main { padding-bottom: 34px; }
   .hero { padding: 17px; }
