@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Timed UGC NET English practice with full-length mock papers and scored answer review.">
+  <title>UGC NET English · Mock Tests</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">N</span><span>UGC NET <strong>English</strong></span></a>
+      <a class="home-link" href="#home">All mocks</a>
+    </div>
+  </header>
+  <main id="app" class="frame" tabindex="-1" aria-busy="true">
+    <p role="status">Loading mock tests…</p>
+    <noscript><p>Enable JavaScript to take a mock test.</p></noscript>
+  </main>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-message"></p>
+    <form method="dialog" class="dialog-actions">
+      <button class="button secondary" value="cancel" autofocus>Cancel</button>
+      <button class="button primary" id="confirm-action" value="confirm"></button>
+    </form>
+  </dialog>
+</body>
+</html>

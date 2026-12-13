@@ -1,0 +1,5604 @@
+{
+  "schema_version": "1.0",
+  "id": "mock-05",
+  "title": "UGC NET–JRF English Mock Test 05",
+  "language": "en",
+  "subject_code": "030",
+  "duration_minutes": 180,
+  "scoring": {
+    "correct": 2,
+    "incorrect": 0,
+    "unanswered": 0
+  },
+  "maximum_marks": 300,
+  "stimuli": [
+    {
+      "id": "5D",
+      "type": "table",
+      "title": "Solar generation (megawatt-hours)",
+      "columns": [
+        "Year",
+        "Block A",
+        "Block B",
+        "Block C",
+        "Block D"
+      ],
+      "rows": [
+        [
+          "2022",
+          50,
+          75,
+          100,
+          25
+        ],
+        [
+          "2023",
+          60,
+          90,
+          110,
+          43
+        ],
+        [
+          "2024",
+          65,
+          105,
+          130,
+          58
+        ],
+        [
+          "2025",
+          80,
+          120,
+          145,
+          55
+        ]
+      ]
+    },
+    {
+      "id": "5R",
+      "type": "prose",
+      "title": "The second survey",
+      "text": "A school asked families how they would prefer to receive routine announcements. The online survey showed a clear preference for emails. Yet the administrative office noticed that several families who called for information had not replied to the survey. A paper version was sent home with the same questions, and more responses preferred a text message or a paper slip. The school retained email as one channel and offered alternatives. It also modified its next survey so that people could reply through any of the three channels from the start. The principal noted that the first group’s preference was real, but it did not automatically represent all families."
+    },
+    {
+      "id": "5P",
+      "type": "prose",
+      "title": "Opening hours",
+      "text": "An exhibition about the history of laundry had hung drawings of machinery in a hall behind a large glass door. Visitors walked past the door without realising it could be opened. When the museum changed nothing except a small notice giving the opening hours, more people came in. That result looked like a success in advertising until an attendant noticed that visitors were reading the sign as permission. The drawings had been visible all along. What changed was the public’s understanding of what it was allowed to do. A door may be physically transparent while its social meaning remains difficult to read."
+    },
+    {
+      "id": "5V",
+      "type": "poem",
+      "title": "Vacant shop",
+      "text": "The sign says OPEN on its faded side;\ninside, the chairs are stacked in twos and threes.\nThe dark display has learned to show the street\ninstead of bread, and couples walking home\ngrow thin as ghosts across the window glass.\nI do not touch the door. A silver bell\nhangs close enough to tremble at my step.\nIt rings in every version but this one."
+    }
+  ],
+  "sections": [
+    {
+      "id": "paper-1",
+      "title": "Paper I · General aptitude",
+      "question_count": 50,
+      "max_marks": 100,
+      "questions": [
+        {
+          "topic": "Data interpretation",
+          "kind": "stimulus",
+          "stem": "By what percentage did the total across all categories increase from 2022 to 2025? Round to one decimal place.",
+          "stimulus_id": "5D",
+          "id": "mock-05-paper-1-q001",
+          "number": 1,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "55.0%"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "70.0%"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "65.0%"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "60.0%"
+            }
+          ]
+        },
+        {
+          "topic": "Data interpretation",
+          "kind": "stimulus",
+          "stem": "Which category had the highest percentage increase from 2022 to 2025?",
+          "stimulus_id": "5D",
+          "id": "mock-05-paper-1-q002",
+          "number": 2,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Block B"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Block A"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Block C"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Block D"
+            }
+          ]
+        },
+        {
+          "topic": "Data interpretation",
+          "kind": "stimulus",
+          "stem": "What was the ratio of Block B to the total in 2024?",
+          "stimulus_id": "5D",
+          "id": "mock-05-paper-1-q003",
+          "number": 3,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "29:179"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "105:358"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "65:179"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "65:358"
+            }
+          ]
+        },
+        {
+          "topic": "Data interpretation",
+          "kind": "stimulus",
+          "stem": "What is the absolute difference between the annual averages for Block C and Block A?",
+          "stimulus_id": "5D",
+          "id": "mock-05-paper-1-q004",
+          "number": 4,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "62.5"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "67.5"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "72.5"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "57.5"
+            }
+          ]
+        },
+        {
+          "topic": "Data interpretation",
+          "kind": "stimulus",
+          "stem": "Between which successive years did the total increase most?",
+          "stimulus_id": "5D",
+          "id": "mock-05-paper-1-q005",
+          "number": 5,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "2024–2025"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "2023–2024"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The increase was identical in all three intervals."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "2022–2023"
+            }
+          ]
+        },
+        {
+          "topic": "ICT",
+          "kind": "single_choice",
+          "stem": "Which device converts signals to allow a computer or router to communicate over a compatible access line that requires modulation and demodulation?",
+          "id": "mock-05-paper-1-q006",
+          "number": 6,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Monitor"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Modem"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Printer"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Keyboard"
+            }
+          ]
+        },
+        {
+          "topic": "People, development and environment",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "Solar power output varies with time of day and weather."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "Sunlight reaching a solar panel varies with time and cloud cover."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q007",
+          "number": 7,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A is true and R is false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both A and R are true, and R does not explain A."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A is false and R is true."
+            }
+          ]
+        },
+        {
+          "topic": "People, development and environment",
+          "kind": "single_choice",
+          "stem": "Which change would best conserve electricity without changing the amount of light delivered by a fixture?",
+          "id": "mock-05-paper-1-q008",
+          "number": 8,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Use a more energy-efficient light source."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Increase the capacity of the backup battery."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Use the same fixture for the same hours at a different time."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Change the electricity provider without altering consumption."
+            }
+          ]
+        },
+        {
+          "topic": "Research aptitude",
+          "kind": "match",
+          "stem": "Match each kind of validity with a typical question.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Internal validity"
+                },
+                {
+                  "label": "B",
+                  "text": "External validity"
+                },
+                {
+                  "label": "C",
+                  "text": "Criterion validity"
+                },
+                {
+                  "label": "D",
+                  "text": "Content validity"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Do findings generalise beyond the studied setting?"
+                },
+                {
+                  "label": "II",
+                  "text": "Does the instrument adequately cover the intended domain?"
+                },
+                {
+                  "label": "III",
+                  "text": "Does the design justify the proposed causal inference?"
+                },
+                {
+                  "label": "IV",
+                  "text": "How closely does the measure relate to a relevant external criterion?"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q009",
+          "number": 9,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–II, C–III, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–IV, C–III, D–II"
+            }
+          ]
+        },
+        {
+          "topic": "People, development and environment",
+          "kind": "single_choice",
+          "stem": "Which process applies to the transition from lichen on bare rock toward a more developed ecosystem?",
+          "id": "mock-05-paper-1-q010",
+          "number": 10,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Biomagnification"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Eutrophication"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Secondary succession after a disturbance that leaves soil"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Primary succession"
+            }
+          ]
+        },
+        {
+          "topic": "Research aptitude",
+          "kind": "single_choice",
+          "stem": "A scholar has papers with citation counts 10, 5, 1, 9, 3, 22, 14. What is the h-index?",
+          "id": "mock-05-paper-1-q011",
+          "number": 11,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "5"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "7"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "6"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "topic": "Mathematical reasoning and aptitude",
+          "kind": "single_choice",
+          "stem": "Each letter is advanced 6 places in the alphabet, wrapping after Z, and the result is then reversed. What is the code for CROWN?",
+          "id": "mock-05-paper-1-q012",
+          "number": 12,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "SBTWH"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "UDVYJ"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "TCUXI"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "IXUCT"
+            }
+          ]
+        },
+        {
+          "topic": "People, development and environment",
+          "kind": "single_choice",
+          "stem": "Which metric compares the time-integrated warming influence of a greenhouse gas with that of carbon dioxide over a specified time horizon?",
+          "id": "mock-05-paper-1-q013",
+          "number": 13,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Air exchange rate"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Global warming potential"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Relative humidity"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Biochemical oxygen demand"
+            }
+          ]
+        },
+        {
+          "topic": "Communication",
+          "kind": "single_choice",
+          "stem": "Which practice is most likely to reduce semantic barriers in a mixed audience?",
+          "id": "mock-05-paper-1-q014",
+          "number": 14,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Define unavoidable technical terms in familiar language."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Use a longer cable without changing the explanation."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Speak faster while retaining the terms."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Remove all examples that clarify meanings."
+            }
+          ]
+        },
+        {
+          "topic": "Teaching aptitude",
+          "kind": "match",
+          "stem": "Match each teaching principle with an illustration.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Simple to complex"
+                },
+                {
+                  "label": "B",
+                  "text": "Learning by doing"
+                },
+                {
+                  "label": "C",
+                  "text": "Known to unknown"
+                },
+                {
+                  "label": "D",
+                  "text": "Concrete to abstract"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Use objects before symbols"
+                },
+                {
+                  "label": "II",
+                  "text": "Introduce a basic procedure before a combined task"
+                },
+                {
+                  "label": "III",
+                  "text": "Begin with a familiar phenomenon"
+                },
+                {
+                  "label": "IV",
+                  "text": "Have students carry out the operation"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q015",
+          "number": 15,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–IV, B–I, C–II, D–III"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–II, B–III, C–I, D–IV"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–I, B–II, C–IV, D–III"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–IV, C–III, D–I"
+            }
+          ]
+        },
+        {
+          "topic": "Higher education system",
+          "kind": "match",
+          "stem": "Match the policy or education term with its practical role.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Learning outcome"
+                },
+                {
+                  "label": "B",
+                  "text": "Open educational resource"
+                },
+                {
+                  "label": "C",
+                  "text": "Institutional autonomy"
+                },
+                {
+                  "label": "D",
+                  "text": "Research ethics"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Material with permissions enabling reuse under its terms"
+                },
+                {
+                  "label": "II",
+                  "text": "Principles for responsible conduct of inquiry"
+                },
+                {
+                  "label": "III",
+                  "text": "An authorised degree of academic decision-making independence"
+                },
+                {
+                  "label": "IV",
+                  "text": "Knowledge or capability a learner should demonstrate"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q016",
+          "number": 16,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–I, B–II, C–III, D–IV"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–III, B–IV, C–II, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–IV, C–III, D–II"
+            }
+          ]
+        },
+        {
+          "topic": "People, development and environment",
+          "kind": "match",
+          "stem": "Match the agreement or goal with its focus.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "SDG 13"
+                },
+                {
+                  "label": "B",
+                  "text": "Kyoto Protocol"
+                },
+                {
+                  "label": "C",
+                  "text": "Stockholm Convention"
+                },
+                {
+                  "label": "D",
+                  "text": "Ramsar Convention"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Wetlands of international importance"
+                },
+                {
+                  "label": "II",
+                  "text": "Persistent organic pollutants"
+                },
+                {
+                  "label": "III",
+                  "text": "Climate action"
+                },
+                {
+                  "label": "IV",
+                  "text": "Binding quantified emissions commitments for listed industrialised parties"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q017",
+          "number": 17,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–II, B–IV, C–III, D–I"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–III, B–IV, C–II, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–II, C–III, D–IV"
+            }
+          ]
+        },
+        {
+          "topic": "Mathematical reasoning and aptitude",
+          "kind": "single_choice",
+          "stem": "Find the next term after 8, 17, 28, 41, 56.",
+          "id": "mock-05-paper-1-q018",
+          "number": 18,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "75"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "73"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "72"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "71"
+            }
+          ]
+        },
+        {
+          "topic": "Logical reasoning",
+          "kind": "single_choice",
+          "stem": "Which proposition is the contradictory of the claim ‘All gardeners are poets.’?",
+          "id": "mock-05-paper-1-q019",
+          "number": 19,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Some gardeners are poets."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "No gardeners are poets."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "All gardeners are poets."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Some gardeners are not poets."
+            }
+          ]
+        },
+        {
+          "topic": "Teaching aptitude",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "A formative quiz can support learning even when its score does not contribute to the final grade."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "The responses can guide timely feedback and instructional changes."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q020",
+          "number": 20,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A is false and R is true."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A is true and R is false."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Both A and R are true, and R does not explain A."
+            }
+          ]
+        },
+        {
+          "topic": "ICT",
+          "kind": "single_choice",
+          "stem": "Which number of bits makes up an IPv4 address?",
+          "id": "mock-05-paper-1-q021",
+          "number": 21,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "32"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "64"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "16"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "128"
+            }
+          ]
+        },
+        {
+          "topic": "Teaching aptitude",
+          "kind": "single_choice",
+          "stem": "What is the objective of inclusive teaching?",
+          "id": "mock-05-paper-1-q022",
+          "number": 22,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Replace feedback entirely with attendance data."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Remove challenging tasks for all students."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Set a single unsupported route for everyone."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Provide meaningful access and participation for diverse learners."
+            }
+          ]
+        },
+        {
+          "topic": "Mathematical reasoning and aptitude",
+          "kind": "single_choice",
+          "stem": "Which option correctly orders 11/16, 7/10, 9/13, 13/19 from smallest to largest?",
+          "id": "mock-05-paper-1-q023",
+          "number": 23,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "13/19 < 11/16 < 9/13 < 7/10"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "11/16 < 13/19 < 9/13 < 7/10"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "7/10 < 9/13 < 11/16 < 13/19"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "13/19 < 9/13 < 11/16 < 7/10"
+            }
+          ]
+        },
+        {
+          "topic": "Logical reasoning",
+          "kind": "single_choice",
+          "stem": "A reason is present both in relevant cases where the conclusion holds and in countercases where it fails. Which diagnosis fits Indian logic?",
+          "id": "mock-05-paper-1-q024",
+          "number": 24,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Śabda"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Savyabhicāra"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Pratyakṣa"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Upamāna"
+            }
+          ]
+        },
+        {
+          "topic": "Higher education system",
+          "kind": "single_choice",
+          "stem": "What was the broad scope of the Kothari Commission of 1964–1966?",
+          "id": "mock-05-paper-1-q025",
+          "number": 25,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Conduct entrance tests for higher education."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Regulate software testing in schools."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Examine only university English curricula."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Review multiple levels and aspects of Indian education."
+            }
+          ]
+        },
+        {
+          "topic": "Teaching aptitude",
+          "kind": "single_choice",
+          "stem": "Which activity gives the clearest evidence that learners can transfer a concept?",
+          "id": "mock-05-paper-1-q026",
+          "number": 26,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Copying its wording onto a page"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Recognising a phrase that appeared in the lecture"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Repeating the worked example with identical values"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Applying it to a new problem with altered conditions"
+            }
+          ]
+        },
+        {
+          "topic": "Logical reasoning",
+          "kind": "single_choice",
+          "stem": "If all small journals are local publications and all periodicals are small journals, what additional statement is implied?",
+          "id": "mock-05-paper-1-q027",
+          "number": 27,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "All local publications are periodicals."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "All periodicals are local publications."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "No periodicals are local publications."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "All small journals are periodicals."
+            }
+          ]
+        },
+        {
+          "topic": "Higher education system",
+          "kind": "single_choice",
+          "stem": "What does the NEP emphasis on holistic education support?",
+          "id": "mock-05-paper-1-q028",
+          "number": 28,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Excluding arts from the undergraduate experience."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Separating a learner’s development from all co-curricular activity."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Integrating disciplinary study with capacities such as communication, ethics and creativity."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Reducing curricula solely to facts examined by multiple choice."
+            }
+          ]
+        },
+        {
+          "topic": "ICT",
+          "kind": "single_choice",
+          "stem": "Which binary value is equivalent to hexadecimal 6E?",
+          "id": "mock-05-paper-1-q029",
+          "number": 29,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "1101100"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "1110010"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "1101110"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "1101111"
+            }
+          ]
+        },
+        {
+          "topic": "Communication",
+          "kind": "single_choice",
+          "stem": "Which process involves shaping how an issue is interpreted through the angles and details emphasised in a message?",
+          "id": "mock-05-paper-1-q030",
+          "number": 30,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Transmission of binary bits"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Massed rehearsal"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Framing"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Decibel scaling"
+            }
+          ]
+        },
+        {
+          "topic": "Teaching aptitude",
+          "kind": "chronology",
+          "stem": "Put the steps of the described feedback cycle in order. Begin with the learner’s initial work.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Learner revises using the feedback"
+                },
+                {
+                  "label": "B",
+                  "text": "Teacher reassesses the revised work"
+                },
+                {
+                  "label": "C",
+                  "text": "Teacher gives feedback on the attempt"
+                },
+                {
+                  "label": "D",
+                  "text": "Learner submits an initial attempt"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q031",
+          "number": 31,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "C → B → A → D"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "D → C → A → B"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "D → A → B → C"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "C → A → D → B"
+            }
+          ]
+        },
+        {
+          "topic": "Research aptitude",
+          "kind": "single_choice",
+          "stem": "Which method makes it possible to include all groups of different sizes proportionately in a probability sample?",
+          "id": "mock-05-paper-1-q032",
+          "number": 32,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Proportionate stratified sampling"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Snowball sampling"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Expert purposive sampling"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Volunteer sampling"
+            }
+          ]
+        },
+        {
+          "topic": "ICT",
+          "kind": "match",
+          "stem": "Match the storage or memory term with a description.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Cache"
+                },
+                {
+                  "label": "B",
+                  "text": "RAM"
+                },
+                {
+                  "label": "C",
+                  "text": "SSD"
+                },
+                {
+                  "label": "D",
+                  "text": "HDD"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Nonvolatile magnetic disk storage"
+                },
+                {
+                  "label": "II",
+                  "text": "Nonvolatile storage with no spinning platter"
+                },
+                {
+                  "label": "III",
+                  "text": "Volatile working memory"
+                },
+                {
+                  "label": "IV",
+                  "text": "Small, fast memory serving frequently needed data"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q033",
+          "number": 33,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–I, B–III, C–IV, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–II, C–IV, D–I"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–IV, B–III, C–II, D–I"
+            }
+          ]
+        },
+        {
+          "topic": "Mathematical reasoning and aptitude",
+          "kind": "single_choice",
+          "stem": "An item priced at ₹2400 is discounted by 10% and then by 25% on the reduced price. What amount is paid?",
+          "id": "mock-05-paper-1-q034",
+          "number": 34,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "₹1620.00"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "₹1650.00"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "₹1640.00"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "₹1600.00"
+            }
+          ]
+        },
+        {
+          "topic": "Communication",
+          "kind": "match",
+          "stem": "Match the theorist or model to an associated emphasis.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Lasswell"
+                },
+                {
+                  "label": "B",
+                  "text": "Katz and Lazarsfeld"
+                },
+                {
+                  "label": "C",
+                  "text": "McLuhan"
+                },
+                {
+                  "label": "D",
+                  "text": "Shannon and Weaver"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "The medium is the message"
+                },
+                {
+                  "label": "II",
+                  "text": "Who says what through which channel to whom with what effect"
+                },
+                {
+                  "label": "III",
+                  "text": "Two-step flow of communication"
+                },
+                {
+                  "label": "IV",
+                  "text": "Transmission of signals and noise"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q035",
+          "number": 35,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–I, B–III, C–IV, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–I, C–II, D–III"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–II, B–III, C–I, D–IV"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–IV, B–II, C–III, D–I"
+            }
+          ]
+        },
+        {
+          "topic": "Mathematical reasoning and aptitude",
+          "kind": "single_choice",
+          "stem": "A vehicle covers the same distance at 54 km/h outward and at 90 km/h on the return. What is the average speed, to one decimal place?",
+          "id": "mock-05-paper-1-q036",
+          "number": 36,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "73.5 km/h"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "63.5 km/h"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "70.5 km/h"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "67.5 km/h"
+            }
+          ]
+        },
+        {
+          "topic": "ICT",
+          "kind": "single_choice",
+          "stem": "An Excel formula refers to $F8. It is copied one column right and 6 rows down. Which reference results?",
+          "id": "mock-05-paper-1-q037",
+          "number": 37,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "$G14"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "$F8"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "$F14"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "G$8"
+            }
+          ]
+        },
+        {
+          "topic": "Higher education system",
+          "kind": "single_choice",
+          "stem": "Which is a major objective of SWAYAM as an educational platform?",
+          "id": "mock-05-paper-1-q038",
+          "number": 38,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Administer all campus examinations."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Provide access to online courses."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Replace every university degree with school certification."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Rank universities for accreditation."
+            }
+          ]
+        },
+        {
+          "topic": "Research aptitude",
+          "kind": "single_choice",
+          "stem": "A repeated measure produces substantially different results despite stable conditions. What is most immediately in question?",
+          "id": "mock-05-paper-1-q039",
+          "number": 39,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The number of authors"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "External funding"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Reliability"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Use of stratified sampling"
+            }
+          ]
+        },
+        {
+          "topic": "Logical reasoning",
+          "kind": "single_choice",
+          "stem": "What is the fallacy of assuming that a whole has a property merely because each part does?",
+          "id": "mock-05-paper-1-q040",
+          "number": 40,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Composition"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Division"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Appeal to pity"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Amphiboly"
+            }
+          ]
+        },
+        {
+          "topic": "Communication",
+          "kind": "single_choice",
+          "stem": "An urgent broadcast is sent by radio to a broad geographically dispersed public. What kind of communication is this?",
+          "id": "mock-05-paper-1-q041",
+          "number": 41,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Dyadic interpersonal communication"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Small-group communication"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Mass communication"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Intrapersonal communication"
+            }
+          ]
+        },
+        {
+          "topic": "Research aptitude",
+          "kind": "single_choice",
+          "stem": "A simple random sample has n = 100 and a standard deviation of 45. Ignoring finite-population correction, what is the estimated standard error of its mean?",
+          "id": "mock-05-paper-1-q042",
+          "number": 42,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "4.5"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "5.5"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "6.5"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "5"
+            }
+          ]
+        },
+        {
+          "topic": "Logical reasoning",
+          "kind": "single_choice",
+          "stem": "Which terms are distributed in the proposition ‘Every editor is a reader’?",
+          "id": "mock-05-paper-1-q043",
+          "number": 43,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Subject only"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Predicate only"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both terms"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Neither term"
+            }
+          ]
+        },
+        {
+          "topic": "Higher education system",
+          "kind": "single_choice",
+          "stem": "What would be assessed in an institutional ranking under a multidimensional framework?",
+          "id": "mock-05-paper-1-q044",
+          "number": 44,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Only the number of cafeteria seats"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Several indicators such as teaching, research and graduation outcomes"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A single candidate’s examination score"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Only the alphabetical order of names"
+            }
+          ]
+        },
+        {
+          "topic": "Communication",
+          "kind": "statement_pair",
+          "stem": "Choose the option that correctly evaluates the two statements.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Statement I",
+                  "text": "Feedback can itself be a form of communication."
+                },
+                {
+                  "label": "Statement II",
+                  "text": "Feedback can only take verbal form."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-1-q045",
+          "number": 45,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Statement I is false and Statement II is true."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both statements are true."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both statements are false."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Statement I is true and Statement II is false."
+            }
+          ]
+        },
+        {
+          "topic": "Reading comprehension",
+          "kind": "stimulus",
+          "stem": "Why were some families underrepresented in the first survey?",
+          "stimulus_id": "5R",
+          "id": "mock-05-paper-1-q046",
+          "number": 46,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The online response method did not reach or attract all families equally."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The survey was conducted in a different school."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The school asked an entirely different question on the paper survey."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Every household had already responded to the online survey."
+            }
+          ]
+        },
+        {
+          "topic": "Reading comprehension",
+          "kind": "stimulus",
+          "stem": "What did the second survey reveal?",
+          "stimulus_id": "5R",
+          "id": "mock-05-paper-1-q047",
+          "number": 47,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The original responses had all been fabricated."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Some families preferred channels other than email."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "There was a universal preference for paper."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Every original email respondent changed their preference."
+            }
+          ]
+        },
+        {
+          "topic": "Reading comprehension",
+          "kind": "stimulus",
+          "stem": "What approach did the school adopt for future surveys?",
+          "stimulus_id": "5R",
+          "id": "mock-05-paper-1-q048",
+          "number": 48,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Limit participation to families who first respond online."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Offer a new response channel only when it agrees with email."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Provide multiple response routes at the outset."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Replace all announcements with phone calls only."
+            }
+          ]
+        },
+        {
+          "topic": "Reading comprehension",
+          "kind": "stimulus",
+          "stem": "Which inference is best supported?",
+          "stimulus_id": "5R",
+          "id": "mock-05-paper-1-q049",
+          "number": 49,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Email is unsuitable for every school communication."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Paper surveys are always more representative than digital surveys."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The way researchers collect responses can affect whose views they hear."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The first survey could not contain any genuine preference."
+            }
+          ]
+        },
+        {
+          "topic": "Reading comprehension",
+          "kind": "stimulus",
+          "stem": "What does ‘retained’ mean here?",
+          "stimulus_id": "5R",
+          "id": "mock-05-paper-1-q050",
+          "number": 50,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Surveyed separately"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Replaced immediately"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Kept in use"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Distrusted on principle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-2",
+      "title": "Paper II · English (030)",
+      "question_count": 100,
+      "max_marks": 200,
+      "questions": [
+        {
+          "topic": "Non-fictional prose",
+          "kind": "chronology",
+          "stem": "Arrange these works by first publication, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Narrative of the Life of Frederick Douglass"
+                },
+                {
+                  "label": "B",
+                  "text": "The Fire Next Time"
+                },
+                {
+                  "label": "C",
+                  "text": "Three Guineas"
+                },
+                {
+                  "label": "D",
+                  "text": "The Education of Henry Adams, private printing"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q001",
+          "number": 1,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "D → C → A → B"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "D → A → B → C"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "D → B → A → C"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A → D → C → B"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "statement_pair",
+          "stem": "Choose the option that correctly evaluates the two statements.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Statement I",
+                  "text": "The Fool in King Lear can criticise the king through wit."
+                },
+                {
+                  "label": "Statement II",
+                  "text": "A play can give socially subordinate characters a distinctive perspective on power."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q002",
+          "number": 2,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Both statements are false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both statements are true."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Statement I is false and Statement II is true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Statement I is true and Statement II is false."
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "single_choice",
+          "stem": "Which novella by Aphra Behn recounts the enslavement and rebellion of an African prince in Surinam?",
+          "id": "mock-05-paper-2-q003",
+          "number": 3,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Pamela"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Oroonoko"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Evelina"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Moll Flanders"
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "single_choice",
+          "stem": "What is the purpose of defining a corpus’s inclusion criteria before analysis?",
+          "id": "mock-05-paper-2-q004",
+          "number": 4,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Remove the need for citations or documented methods."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Make the findings immune to critique."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Allow any conflicting text to be excluded silently."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Make it clear which materials count as evidence and why."
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "match",
+          "stem": "Match each Shakespearean character with a play.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Angelo"
+                },
+                {
+                  "label": "B",
+                  "text": "Cressida"
+                },
+                {
+                  "label": "C",
+                  "text": "Paulina"
+                },
+                {
+                  "label": "D",
+                  "text": "Volumnia"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Troilus and Cressida"
+                },
+                {
+                  "label": "II",
+                  "text": "Measure for Measure"
+                },
+                {
+                  "label": "III",
+                  "text": "The Winter’s Tale"
+                },
+                {
+                  "label": "IV",
+                  "text": "Coriolanus"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q005",
+          "number": 5,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–II, B–I, C–III, D–IV"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–II, C–I, D–III"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–III, B–IV, C–II, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–IV, C–III, D–II"
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "statement_pair",
+          "stem": "Choose the option that correctly evaluates the two statements.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Statement I",
+                  "text": "The circulation of English in India is connected to educational institutions."
+                },
+                {
+                  "label": "Statement II",
+                  "text": "Indian English literary texts can draw on more than one language tradition."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q006",
+          "number": 6,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Statement I is true and Statement II is false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both statements are false."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both statements are true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Statement I is false and Statement II is true."
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "single_choice",
+          "stem": "Who wrote ‘Politics and the English Language’?",
+          "id": "mock-05-paper-2-q007",
+          "number": 7,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "George Orwell"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Aldous Huxley"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "E. M. Forster"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "H. G. Wells"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "single_choice",
+          "stem": "Why might a cultural historian examine a colonial school reader as well as a canonical novel?",
+          "id": "mock-05-paper-2-q008",
+          "number": 8,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Both must fall into exactly the same genre."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The school reader is automatically a first edition of the novel."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both can circulate assumptions about identity, value and belonging."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Only canonical novels carry social values."
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "single_choice",
+          "stem": "What is an aporia in a deconstructive reading?",
+          "id": "mock-05-paper-2-q009",
+          "number": 9,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A factual mistake that is always solved by proofreading"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "An impasse or tension at which a text resists a stable resolution"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A Greek term for the turn in the tragic plot"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A proof of a single final meaning"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "single_choice",
+          "stem": "Which work is a pastoral elegy by Milton?",
+          "id": "mock-05-paper-2-q010",
+          "number": 10,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Samson Agonistes"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Areopagitica"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Lycidas"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Comus"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "chronology",
+          "stem": "Arrange these cultural studies figures by birth, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Stuart Hall"
+                },
+                {
+                  "label": "B",
+                  "text": "Raymond Williams"
+                },
+                {
+                  "label": "C",
+                  "text": "Antonio Gramsci"
+                },
+                {
+                  "label": "D",
+                  "text": "Theodor Adorno"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q011",
+          "number": 11,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "C → D → B → A"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "C → A → D → B"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "B → C → A → D"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A → D → C → B"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "single_choice",
+          "stem": "Which Shakespearean character disguises herself as Cesario?",
+          "id": "mock-05-paper-2-q012",
+          "number": 12,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Viola"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Rosalind"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Portia"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Beatrice"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "chronology",
+          "stem": "Arrange these critics by birth, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Walter Pater"
+                },
+                {
+                  "label": "B",
+                  "text": "Cleanth Brooks"
+                },
+                {
+                  "label": "C",
+                  "text": "William Wordsworth"
+                },
+                {
+                  "label": "D",
+                  "text": "Alexander Pope"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q013",
+          "number": 13,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "D → C → A → B"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "B → C → D → A"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A → D → B → C"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "B → C → A → D"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "single_choice",
+          "stem": "What are the implied meanings a hearer may infer from an utterance that go beyond its literal content in Gricean pragmatics?",
+          "id": "mock-05-paper-2-q014",
+          "number": 14,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Morpheme boundaries"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Conversational implicatures"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Phonotactic rules"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Grammatical genders"
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "single_choice",
+          "stem": "Which is a more focused research question than ‘Women in fiction’?",
+          "id": "mock-05-paper-2-q015",
+          "number": 15,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "How does narrative viewpoint shape the representation of women’s work in two specified novels?"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "What is every fact about fiction?"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Why does one novel prove the full history of a country?"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Why does all fiction depict women in exactly the same way?"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "match",
+          "stem": "Match each scholar with a contribution.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "J. L. Austin"
+                },
+                {
+                  "label": "B",
+                  "text": "Ferdinand de Saussure"
+                },
+                {
+                  "label": "C",
+                  "text": "William Labov"
+                },
+                {
+                  "label": "D",
+                  "text": "Noam Chomsky"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Empirical studies of language variation in communities"
+                },
+                {
+                  "label": "II",
+                  "text": "Performative utterances"
+                },
+                {
+                  "label": "III",
+                  "text": "Langue and parole"
+                },
+                {
+                  "label": "IV",
+                  "text": "Competence and performance"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q016",
+          "number": 16,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–I, B–III, C–II, D–IV"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–II, C–IV, D–I"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–I, B–IV, C–II, D–III"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–III, C–I, D–IV"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "single_choice",
+          "stem": "Which distinction is most important to Plato’s criticism of mimetic art in Book X of the Republic?",
+          "id": "mock-05-paper-2-q017",
+          "number": 17,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Distinction between trade unions and publishers"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Distinction among forms, material objects and artistic imitations"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Distinction between signifier and signified"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Distinction between free verse and a sonnet"
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "single_choice",
+          "stem": "Which novel written by Daniel Defoe follows a woman who recounts her marriages, thefts and eventual transportation?",
+          "id": "mock-05-paper-2-q018",
+          "number": 18,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Evelina"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Clarissa"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Roxana"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Moll Flanders"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "single_choice",
+          "stem": "Which distinction is useful when a television company designs a preferred message but viewers interpret it differently?",
+          "id": "mock-05-paper-2-q019",
+          "number": 19,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Encoding and decoding"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Meter and rhythm"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Plot and story as exact equivalents"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Morpheme and allomorph"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "match",
+          "stem": "Match each writer with a work of criticism.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "F. R. Leavis"
+                },
+                {
+                  "label": "B",
+                  "text": "Matthew Arnold"
+                },
+                {
+                  "label": "C",
+                  "text": "Percy Bysshe Shelley"
+                },
+                {
+                  "label": "D",
+                  "text": "Samuel Taylor Coleridge"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Essays in Criticism"
+                },
+                {
+                  "label": "II",
+                  "text": "The Great Tradition"
+                },
+                {
+                  "label": "III",
+                  "text": "A Defence of Poetry"
+                },
+                {
+                  "label": "IV",
+                  "text": "Biographia Literaria"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q020",
+          "number": 20,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–I, B–IV, C–II, D–III"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–II, B–I, C–III, D–IV"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–II, C–III, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–II, C–IV, D–III"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "single_choice",
+          "stem": "Which method distinguishes simultaneous study of the state of a language from historical change?",
+          "id": "mock-05-paper-2-q021",
+          "number": 21,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The metaphor–metonymy distinction alone"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The synonym–antonym distinction"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The synchronic–diachronic distinction"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A nominal–ordinal scale distinction"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "single_choice",
+          "stem": "Which term describes poetry that describes or engages a visual work of art?",
+          "id": "mock-05-paper-2-q022",
+          "number": 22,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Ekphrasis"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Anagnorisis"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Litotes"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Bathos"
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "single_choice",
+          "stem": "Which Toru Dutt poem recreates memory through the description of a beloved tree?",
+          "id": "mock-05-paper-2-q023",
+          "number": 23,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "‘An Introduction’"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "‘Palanquin Bearers’"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "‘Our Casuarina Tree’"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "‘The Professor’"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "single_choice",
+          "stem": "What does anaphora do in a poem?",
+          "id": "mock-05-paper-2-q024",
+          "number": 24,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Repeats the ending of successive clauses only."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Suppresses the initial sound of a word."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Repeats a word or phrase at the start of successive units."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Reverses the syntax in alternating lines."
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "single_choice",
+          "stem": "What is Horace’s famous formulation about poetry and painting?",
+          "id": "mock-05-paper-2-q025",
+          "number": 25,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "In medias res as a complete equivalent of the analogy"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Ut pictura poesis"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Dulce et decorum est pro patria mori"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Ars longa, vita brevis"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "single_choice",
+          "stem": "Which character brokers the illusion that the character in The Alchemist called Subtle can make others rich?",
+          "id": "mock-05-paper-2-q026",
+          "number": 26,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Face"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Touchstone"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Bosola"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Mosca"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "single_choice",
+          "stem": "Which theory links technological reproduction to transformations in the ‘aura’ of artworks?",
+          "id": "mock-05-paper-2-q027",
+          "number": 27,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Foucault’s account of the panopticon alone"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Walter Benjamin’s account of reproducibility"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Barthes’s taxonomy of narrative codes alone"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Gramsci’s account of organic intellectuals"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "single_choice",
+          "stem": "Which is the main object of a literary review essay on new editions of a text?",
+          "id": "mock-05-paper-2-q028",
+          "number": 28,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Replace all criticism with prices and ISBNs."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Only copy the table of contents of each edition."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Summarise the author’s life regardless of the editions."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Evaluate the editions and the significance of the differences between them."
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "single_choice",
+          "stem": "Which convention is especially characteristic of a Greek dramatic chorus?",
+          "id": "mock-05-paper-2-q029",
+          "number": 29,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Speaking only as the sole named protagonist"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Commenting collectively on the action"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Standing outside the play without reference to its action"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Revealing prose footnotes to the audience"
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "single_choice",
+          "stem": "Which theme is centrally explored in F. Scott Fitzgerald’s The Great Gatsby?",
+          "id": "mock-05-paper-2-q030",
+          "number": 30,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The organisation of a Caribbean slave rebellion"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Desire, wealth and the limits of self-invention in the American setting"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Marriage and property in early nineteenth-century England"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The quest for the Holy Grail"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "Wordsworth recommends distancing poetic language from all ordinary speech."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "Wordsworth links the language of poetry with a selection from language used by people."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q031",
+          "number": 31,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A is true and R is false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both A and R are true, and R does not explain A."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A is false and R is true."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "match",
+          "stem": "Match each American poet with a work.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Emily Dickinson"
+                },
+                {
+                  "label": "B",
+                  "text": "Robert Frost"
+                },
+                {
+                  "label": "C",
+                  "text": "Sylvia Plath"
+                },
+                {
+                  "label": "D",
+                  "text": "Wallace Stevens"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Sunday Morning"
+                },
+                {
+                  "label": "II",
+                  "text": "I heard a Fly buzz – when I died"
+                },
+                {
+                  "label": "III",
+                  "text": "Stopping by Woods on a Snowy Evening"
+                },
+                {
+                  "label": "IV",
+                  "text": "Lady Lazarus"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q032",
+          "number": 32,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–IV, B–I, C–II, D–III"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–II, C–I, D–III"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–II, B–III, C–I, D–IV"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–III, C–IV, D–I"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "statement_pair",
+          "stem": "Choose the option that correctly evaluates the two statements.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Statement I",
+                  "text": "The signified always denotes the physical sequence of sounds."
+                },
+                {
+                  "label": "Statement II",
+                  "text": "A language variety with no written standard has no grammar."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q033",
+          "number": 33,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Statement I is true and Statement II is false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both statements are false."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Statement I is false and Statement II is true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Both statements are true."
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "chronology",
+          "stem": "Arrange these works of prose fiction by first publication, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Heart of Darkness, first serial appearance"
+                },
+                {
+                  "label": "B",
+                  "text": "Wuthering Heights"
+                },
+                {
+                  "label": "C",
+                  "text": "Tristram Shandy, first two volumes"
+                },
+                {
+                  "label": "D",
+                  "text": "Gulliver’s Travels"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q034",
+          "number": 34,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A → D → B → C"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A → B → C → D"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "D → C → B → A"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A → C → D → B"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "single_choice",
+          "stem": "Which book by Virginia Woolf is a collection of essays that includes ‘Modern Fiction’ in its first series?",
+          "id": "mock-05-paper-2-q035",
+          "number": 35,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Moments of Being"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The Common Reader"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Three Guineas"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A Writer’s Diary"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "match",
+          "stem": "Match each theory book with its author.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Of Grammatology"
+                },
+                {
+                  "label": "B",
+                  "text": "The Anxiety of Influence"
+                },
+                {
+                  "label": "C",
+                  "text": "The Second Sex"
+                },
+                {
+                  "label": "D",
+                  "text": "Orientalism"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Harold Bloom"
+                },
+                {
+                  "label": "II",
+                  "text": "Jacques Derrida"
+                },
+                {
+                  "label": "III",
+                  "text": "Simone de Beauvoir"
+                },
+                {
+                  "label": "IV",
+                  "text": "Edward Said"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q036",
+          "number": 36,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–I, B–III, C–IV, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–III, C–II, D–I"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–I, B–III, C–II, D–IV"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–I, C–III, D–IV"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "single_choice",
+          "stem": "Who composed The Rime of the Ancient Mariner?",
+          "id": "mock-05-paper-2-q037",
+          "number": 37,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "William Wordsworth"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Robert Southey"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Samuel Taylor Coleridge"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "John Keats"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "statement_pair",
+          "stem": "Choose the option that correctly evaluates the two statements.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Statement I",
+                  "text": "An elegy can move from lament toward consolation."
+                },
+                {
+                  "label": "Statement II",
+                  "text": "Every elegy must end in consolation."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q038",
+          "number": 38,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Both statements are false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both statements are true."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Statement I is false and Statement II is true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Statement I is true and Statement II is false."
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "single_choice",
+          "stem": "What is the main concern of Said’s idea of imaginative geography?",
+          "id": "mock-05-paper-2-q039",
+          "number": 39,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A form of lexical morphology"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A scale for rating reader emotion"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Culturally constructed spatial distinctions such as an opposition between ‘our’ space and ‘theirs’"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "An exact atlas of ship routes in a novel"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "single_choice",
+          "stem": "Which feature differentiates a reasoned essay from a list of personal preferences?",
+          "id": "mock-05-paper-2-q040",
+          "number": 40,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "It requires every paragraph to use the same word count."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "It is never intended for an audience."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "It connects evidence and claims through argument."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "It must avoid any first-person sentence."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "chronology",
+          "stem": "Arrange these poems by first publication, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Ode on a Grecian Urn"
+                },
+                {
+                  "label": "B",
+                  "text": "Lycidas"
+                },
+                {
+                  "label": "C",
+                  "text": "Dover Beach"
+                },
+                {
+                  "label": "D",
+                  "text": "The Deserted Village"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q041",
+          "number": 41,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "B → D → A → C"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A → B → C → D"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "B → C → A → D"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A → D → B → C"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "single_choice",
+          "stem": "What does Hall mean by a preferred reading in a media text?",
+          "id": "mock-05-paper-2-q042",
+          "number": 42,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A reading invited or privileged by the text’s encoding"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "An interpretation every viewer is legally required to adopt"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A private interpretation entirely independent of the message"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The earliest known edition of the text"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "single_choice",
+          "stem": "How is Bhabha’s hybridity concept most usefully applied in readings of colonial discourse?",
+          "id": "mock-05-paper-2-q043",
+          "number": 43,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "To examine unstable negotiation that unsettles claims to pure cultural authority"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "To find an author’s intended rhyme scheme"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "To classify cultures into scientifically fixed pure types"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "To assume every encounter results in equal power"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "single_choice",
+          "stem": "Which scholar wrote Orientalism?",
+          "id": "mock-05-paper-2-q044",
+          "number": 44,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Edward Said"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Homi K. Bhabha"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Ngũgĩ wa Thiong’o"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Frantz Fanon"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "A polemical essay advocates a position in a disputed matter."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "A polemical essay has no intended audience."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q045",
+          "number": 45,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Both A and R are true, and R does not explain A."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A is false and R is true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A is true and R is false."
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "single_choice",
+          "stem": "Which statement about an English dialect is linguistically sound?",
+          "id": "mock-05-paper-2-q046",
+          "number": 46,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A national standard is the only variety with a lexicon."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A dialect may vary in vocabulary, grammar and pronunciation."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A dialect is defined only by differences in handwriting."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A dialect has no grammar."
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "single_choice",
+          "stem": "Which topic is considered when studying English in postcolonial India as a language of both power and access?",
+          "id": "mock-05-paper-2-q047",
+          "number": 47,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Its relation to education, social mobility and linguistic inequality"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The claim that language policy cannot affect educational access"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Only the import distribution of Victorian novels"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The performance history of Greek drama alone"
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "single_choice",
+          "stem": "Which entry can help distinguish original publication from a reprint in a textual study?",
+          "id": "mock-05-paper-2-q048",
+          "number": 48,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "An author photo alone"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A publisher’s logo alone"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "An ISBN for an unrelated edition"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "An edition note with separate dates where relevant"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "single_choice",
+          "stem": "Which book by Edward Said connects the nineteenth-century novel and related cultural forms with empire?",
+          "id": "mock-05-paper-2-q049",
+          "number": 49,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Representations of the Intellectual"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Out of Place"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The World, the Text, and the Critic"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Culture and Imperialism"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "single_choice",
+          "stem": "What distinguishes a letter published as an open letter?",
+          "id": "mock-05-paper-2-q050",
+          "number": 50,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "It is written with a dictionary open."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "It has no intended audience."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "It exclusively uses prose verse."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "It addresses a named recipient while being intended for public readers as well."
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "match",
+          "stem": "Match each text with its author.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "The Decay of Lying"
+                },
+                {
+                  "label": "B",
+                  "text": "Modern Painters"
+                },
+                {
+                  "label": "C",
+                  "text": "Sartor Resartus"
+                },
+                {
+                  "label": "D",
+                  "text": "The Renaissance"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Thomas Carlyle"
+                },
+                {
+                  "label": "II",
+                  "text": "John Ruskin"
+                },
+                {
+                  "label": "III",
+                  "text": "Walter Pater"
+                },
+                {
+                  "label": "IV",
+                  "text": "Oscar Wilde"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q051",
+          "number": 51,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–IV, B–II, C–I, D–III"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–IV, C–I, D–II"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–I, C–IV, D–III"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "single_choice",
+          "stem": "Which pair illustrates homophony in many standard varieties of English?",
+          "id": "mock-05-paper-2-q052",
+          "number": 52,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "run and running"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "large and small"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "flower and flour"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "write and written"
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "match",
+          "stem": "Match each Boolean operator or search feature with its effect.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Quotation marks around a phrase"
+                },
+                {
+                  "label": "B",
+                  "text": "OR"
+                },
+                {
+                  "label": "C",
+                  "text": "NOT"
+                },
+                {
+                  "label": "D",
+                  "text": "AND"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Searches for the exact phrase on systems supporting this syntax"
+                },
+                {
+                  "label": "II",
+                  "text": "Excludes results matching a specified term"
+                },
+                {
+                  "label": "III",
+                  "text": "Requires both specified search concepts"
+                },
+                {
+                  "label": "IV",
+                  "text": "Accepts either member of a synonym set"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q053",
+          "number": 53,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–III, C–II, D–I"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–II, B–III, C–IV, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–IV, C–II, D–III"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "single_choice",
+          "stem": "What makes a reader-response question different from an author-biographical question?",
+          "id": "mock-05-paper-2-q054",
+          "number": 54,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "It depends solely on the poet’s documented private aims."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "It can be answered only by listing publication years."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "It asks how readers’ activities shape the work’s meaning or realisation."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "It deals exclusively with the author’s childhood."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "single_choice",
+          "stem": "Which American poet wrote ‘The Red Wheelbarrow’?",
+          "id": "mock-05-paper-2-q055",
+          "number": 55,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Walt Whitman"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Robert Frost"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "William Carlos Williams"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Langston Hughes"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "single_choice",
+          "stem": "Who wrote Look Back in Anger?",
+          "id": "mock-05-paper-2-q056",
+          "number": 56,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Harold Pinter"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Samuel Beckett"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "John Osborne"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Terence Rattigan"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "single_choice",
+          "stem": "Who wrote The Archaeology of Knowledge?",
+          "id": "mock-05-paper-2-q057",
+          "number": 57,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Michel Foucault"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Jean Baudrillard"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Jacques Derrida"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Jacques Lacan"
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "single_choice",
+          "stem": "A work draws attention to its status as a fabricated story and reflects on the process of fiction-making. Which term fits?",
+          "id": "mock-05-paper-2-q058",
+          "number": 58,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Documentary realism as a sole criterion"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Metafiction"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Naturalism as a sole criterion"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "New journalism"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "Gramsci’s account of hegemony includes leadership through consent."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "Hall’s encoding/decoding model identifies different positions available to audiences."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q059",
+          "number": 59,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both A and R are true, and R does not explain A."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A is true and R is false."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A is false and R is true."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "match",
+          "stem": "Match the device with an example.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Synecdoche"
+                },
+                {
+                  "label": "B",
+                  "text": "Alliteration"
+                },
+                {
+                  "label": "C",
+                  "text": "Onomatopoeia"
+                },
+                {
+                  "label": "D",
+                  "text": "Apostrophe"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "All hands on deck for all sailors"
+                },
+                {
+                  "label": "II",
+                  "text": "A name such as buzz imitating a sound"
+                },
+                {
+                  "label": "III",
+                  "text": "Repeated initial consonant sounds"
+                },
+                {
+                  "label": "IV",
+                  "text": "An address to the absent dead"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q060",
+          "number": 60,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–II, B–III, C–IV, D–I"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–II, C–III, D–I"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–I, B–III, C–II, D–IV"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "single_choice",
+          "stem": "Which author wrote the long poem The Waste Land?",
+          "id": "mock-05-paper-2-q061",
+          "number": 61,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Ezra Pound"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Hart Crane"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Wallace Stevens"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "T. S. Eliot"
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "match",
+          "stem": "Match each novelist with a work.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Zora Neale Hurston"
+                },
+                {
+                  "label": "B",
+                  "text": "Ralph Ellison"
+                },
+                {
+                  "label": "C",
+                  "text": "Alice Walker"
+                },
+                {
+                  "label": "D",
+                  "text": "Toni Morrison"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "The Color Purple"
+                },
+                {
+                  "label": "II",
+                  "text": "Invisible Man"
+                },
+                {
+                  "label": "III",
+                  "text": "Sula"
+                },
+                {
+                  "label": "IV",
+                  "text": "Their Eyes Were Watching God"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q062",
+          "number": 62,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–II, B–IV, C–III, D–I"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–IV, B–III, C–II, D–I"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–II, C–I, D–III"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–IV, C–I, D–III"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "statement_pair",
+          "stem": "Choose the option that correctly evaluates the two statements.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Statement I",
+                  "text": "Lyotard uses incredulity toward metanarratives to characterise the postmodern."
+                },
+                {
+                  "label": "Statement II",
+                  "text": "In Lyotard’s account, one universal narrative of progress gains complete authority."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q063",
+          "number": 63,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Statement I is true and Statement II is false."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both statements are false."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both statements are true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Statement I is false and Statement II is true."
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "match",
+          "stem": "Match each play with its author.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Evam Indrajit"
+                },
+                {
+                  "label": "B",
+                  "text": "Ghashiram Kotwal"
+                },
+                {
+                  "label": "C",
+                  "text": "Hayavadana"
+                },
+                {
+                  "label": "D",
+                  "text": "Dance Like a Man"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Vijay Tendulkar"
+                },
+                {
+                  "label": "II",
+                  "text": "Badal Sircar"
+                },
+                {
+                  "label": "III",
+                  "text": "Mahesh Dattani"
+                },
+                {
+                  "label": "IV",
+                  "text": "Girish Karnad"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q064",
+          "number": 64,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–IV, B–III, C–II, D–I"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–II, B–I, C–IV, D–III"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–III, B–I, C–II, D–IV"
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "chronology",
+          "stem": "Arrange these Indian English novels by first publication, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "The Vendor of Sweets"
+                },
+                {
+                  "label": "B",
+                  "text": "The Bachelor of Arts"
+                },
+                {
+                  "label": "C",
+                  "text": "The Great Indian Novel"
+                },
+                {
+                  "label": "D",
+                  "text": "The Inheritance of Loss"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q065",
+          "number": 65,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A → B → C → D"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A → C → D → B"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "B → A → C → D"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "D → C → B → A"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "match",
+          "stem": "Match the playwright and play.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "William Congreve"
+                },
+                {
+                  "label": "B",
+                  "text": "Richard Brinsley Sheridan"
+                },
+                {
+                  "label": "C",
+                  "text": "George Etherege"
+                },
+                {
+                  "label": "D",
+                  "text": "Oliver Goldsmith"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "The School for Scandal"
+                },
+                {
+                  "label": "II",
+                  "text": "She Stoops to Conquer"
+                },
+                {
+                  "label": "III",
+                  "text": "The Double-Dealer"
+                },
+                {
+                  "label": "IV",
+                  "text": "The Man of Mode"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q066",
+          "number": 66,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–IV, C–I, D–II"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–III, B–II, C–I, D–IV"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–IV, C–I, D–III"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "single_choice",
+          "stem": "Who wrote the major Sanskrit work Dhvanyāloka on aesthetic suggestion?",
+          "id": "mock-05-paper-2-q067",
+          "number": 67,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Bharata"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Ānandavardhana"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Daṇḍin"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Kuntaka"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "single_choice",
+          "stem": "The plural ending of ‘children’ cannot be derived simply by adding the regular English plural suffix. What broad distinction does the example illustrate?",
+          "id": "mock-05-paper-2-q068",
+          "number": 68,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Synchronic versus diachronic periods only"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Human versus machine translation"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Irregular versus regular inflection"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Phonemic versus phonetic transcription"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "single_choice",
+          "stem": "Who wrote Seven Types of Ambiguity?",
+          "id": "mock-05-paper-2-q069",
+          "number": 69,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "William Wimsatt"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "William Empson"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "I. A. Richards"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Cleanth Brooks"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "match",
+          "stem": "Match each concept with an emphasis.",
+          "blocks": [
+            {
+              "type": "matching_lists",
+              "left": [
+                {
+                  "label": "A",
+                  "text": "Cultural capital"
+                },
+                {
+                  "label": "B",
+                  "text": "Aura"
+                },
+                {
+                  "label": "C",
+                  "text": "Hegemony"
+                },
+                {
+                  "label": "D",
+                  "text": "Interpellation"
+                }
+              ],
+              "right": [
+                {
+                  "label": "I",
+                  "text": "Being addressed and constituted as a subject"
+                },
+                {
+                  "label": "II",
+                  "text": "Valued dispositions, knowledge and credentials"
+                },
+                {
+                  "label": "III",
+                  "text": "Leadership secured partly through consent"
+                },
+                {
+                  "label": "IV",
+                  "text": "The unique presence associated with a work and its history"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q070",
+          "number": 70,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A–II, B–IV, C–III, D–I"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A–III, B–IV, C–I, D–II"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A–II, B–III, C–I, D–IV"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "single_choice",
+          "stem": "Which Restoration play involves Horner’s pretence of impotence?",
+          "id": "mock-05-paper-2-q071",
+          "number": 71,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The Man of Mode"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The Country Wife"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The Rover"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The Way of the World"
+            }
+          ]
+        },
+        {
+          "topic": "Cultural studies",
+          "kind": "single_choice",
+          "stem": "What does a cultural materialist analysis add to a study that only describes the internal structure of a play?",
+          "id": "mock-05-paper-2-q072",
+          "number": 72,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A guarantee that any two productions have the same social function"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A requirement to ignore language wherever possible"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A rule that institutional history determines every word without interpretation"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Attention to the work’s historical institutions, power relations and conditions of production"
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "single_choice",
+          "stem": "Which author wrote The English Teacher, a novel set in Malgudi?",
+          "id": "mock-05-paper-2-q073",
+          "number": 73,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "R. K. Narayan"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Khushwant Singh"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Mulk Raj Anand"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Raja Rao"
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "single_choice",
+          "stem": "Which Thomas Hardy novel follows Tess Durbeyfield?",
+          "id": "mock-05-paper-2-q074",
+          "number": 74,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The Mayor of Casterbridge"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Tess of the d’Urbervilles"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Far from the Madding Crowd"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Jude the Obscure"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "single_choice",
+          "stem": "Which theorist described postmodernism as the cultural logic of late capitalism?",
+          "id": "mock-05-paper-2-q075",
+          "number": 75,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Homi K. Bhabha"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Wolfgang Iser"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Fredric Jameson"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Jacques Lacan"
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "single_choice",
+          "stem": "Who is the central character in Mulk Raj Anand’s Untouchable?",
+          "id": "mock-05-paper-2-q076",
+          "number": 76,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Velutha"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Sriram"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Bakha"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Babulal"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "single_choice",
+          "stem": "In Wordsworth’s Preface, which description of poetry includes emotion ‘recollected in tranquillity’?",
+          "id": "mock-05-paper-2-q077",
+          "number": 77,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "An argument that the poet must speak an artificial language everywhere"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The assumption that only heroic verse can be poetry"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A strict duty to catalogue exact facts without emotion"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A creative process that involves remembered feeling as well as spontaneous overflow"
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "An unreliable narrator need not tell deliberate lies."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "Limited insight, misjudgment and self-deception can create discrepancies between a narrated account and textual evidence."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q078",
+          "number": 78,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A is false and R is true."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A is true and R is false."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Both A and R are true, and R does not explain A."
+            }
+          ]
+        },
+        {
+          "topic": "Fiction and short story",
+          "kind": "single_choice",
+          "stem": "In which novel does a governess narrator tell her story of the children Miles and Flora?",
+          "id": "mock-05-paper-2-q079",
+          "number": 79,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The Ambassadors"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The Portrait of a Lady"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The Turn of the Screw"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The Europeans"
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "single_choice",
+          "stem": "What distinguishes the Works Cited list in an MLA-style paper from a general reading list?",
+          "id": "mock-05-paper-2-q080",
+          "number": 80,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "It is arranged solely by publisher names."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "It contains only the author’s unpublished notes."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "It must contain every work the researcher considered reading."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "It lists the works cited in the paper."
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "assertion_reason",
+          "stem": "Evaluate the assertion and reason, including whether the reason explains the assertion.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "Assertion (A)",
+                  "text": "A responsible quotation can be brief and still require a citation."
+                },
+                {
+                  "label": "Reason (R)",
+                  "text": "Attribution concerns where wording or ideas came from, regardless of the length of the extract."
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q081",
+          "number": 81,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Both A and R are true, and R explains A."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Both A and R are true, and R does not explain A."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A is false and R is true."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A is true and R is false."
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "single_choice",
+          "stem": "Which plot feature defines a well-made play more closely than an absurdist play?",
+          "id": "mock-05-paper-2-q082",
+          "number": 82,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The absence of an expected character structures both acts."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Carefully planted information leads to a tightly organised climax."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Language fails to establish coherent relations among actions."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "The action repeats without progress toward a clear resolution."
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "single_choice",
+          "stem": "How should a researcher handle a contradiction between an archival letter and a later recollection?",
+          "id": "mock-05-paper-2-q083",
+          "number": 83,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Always accept the unpublished record regardless of its history."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Always accept the latest statement regardless of its content."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Compare provenance, dates, context and purpose before weighing the claims."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Replace both sources with a general dictionary."
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "single_choice",
+          "stem": "Who wrote The Inheritance of Loss?",
+          "id": "mock-05-paper-2-q084",
+          "number": 84,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Anita Desai"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Kiran Desai"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Jhumpa Lahiri"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Arundhati Roy"
+            }
+          ]
+        },
+        {
+          "topic": "Language and pedagogy",
+          "kind": "single_choice",
+          "stem": "Which classroom task is most consistent with formative assessment of speaking skills?",
+          "id": "mock-05-paper-2-q085",
+          "number": 85,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Award a final rank without feedback."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Wait until the course ends before observing any speaking."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Give a silent spelling test and infer speaking skills from it alone."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Record a short discussion, give criterion-based feedback and repeat the task."
+            }
+          ]
+        },
+        {
+          "topic": "Research methods and materials",
+          "kind": "single_choice",
+          "stem": "What is a defensible criterion for deciding whether a newspaper item is a primary source?",
+          "id": "mock-05-paper-2-q086",
+          "number": 86,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Whether it is shorter than a journal article"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Its relationship to the particular research question"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Whether it appears in print rather than digitally"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Whether it has a widely read author"
+            }
+          ]
+        },
+        {
+          "topic": "English in India",
+          "kind": "single_choice",
+          "stem": "Which work by Sri Aurobindo is a long poem based on the story of Savitri and Satyavan?",
+          "id": "mock-05-paper-2-q087",
+          "number": 87,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Gitanjali"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Savitri"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The Golden Threshold"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Ancient Ballads and Legends of Hindustan"
+            }
+          ]
+        },
+        {
+          "topic": "Post-war literary theory",
+          "kind": "chronology",
+          "stem": "Arrange these works by first publication in any language, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "S/Z"
+                },
+                {
+                  "label": "B",
+                  "text": "The Interpretation of Dreams"
+                },
+                {
+                  "label": "C",
+                  "text": "The Political Unconscious"
+                },
+                {
+                  "label": "D",
+                  "text": "The Madwoman in the Attic"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q088",
+          "number": 88,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "B → A → D → C"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "D → C → B → A"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "B → A → C → D"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "A → D → B → C"
+            }
+          ]
+        },
+        {
+          "topic": "Drama",
+          "kind": "chronology",
+          "stem": "Arrange these plays by first documented production, earliest first.",
+          "blocks": [
+            {
+              "type": "labeled_list",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Pygmalion, first stage production"
+                },
+                {
+                  "label": "B",
+                  "text": "The School for Scandal"
+                },
+                {
+                  "label": "C",
+                  "text": "A Woman of No Importance"
+                },
+                {
+                  "label": "D",
+                  "text": "The Caretaker"
+                }
+              ]
+            }
+          ],
+          "id": "mock-05-paper-2-q089",
+          "number": 89,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "D → B → C → A"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A → B → D → C"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "B → C → D → A"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "B → C → A → D"
+            }
+          ]
+        },
+        {
+          "topic": "Literary criticism",
+          "kind": "single_choice",
+          "stem": "What is the main concern of the ‘affective fallacy’ as formulated by Wimsatt and Beardsley?",
+          "id": "mock-05-paper-2-q090",
+          "number": 90,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Assuming all manuscripts are printed"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Thinking a foot can include any number of syllables"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Attributing a stanza to the wrong work based on date"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Treating effects on readers as equivalent to the poem or as the standard of critical judgment"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "stimulus",
+          "stem": "Why had many visitors previously passed the door?",
+          "stimulus_id": "5P",
+          "id": "mock-05-paper-2-q091",
+          "number": 91,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The door bore a written prohibition."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "They could not physically see the drawings."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "They did not know the hall behind it was open to them."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "They had already seen all the machines in operation."
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "stimulus",
+          "stem": "What was the attendant’s main contribution?",
+          "stimulus_id": "5P",
+          "id": "mock-05-paper-2-q092",
+          "number": 92,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "An estimate of the glass door’s market value"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A different explanation for why the notice changed behaviour"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "A redesign of the mechanical drawings"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Confirmation that the sign had changed opening hours"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "stimulus",
+          "stem": "What does the final sentence contrast?",
+          "stimulus_id": "5P",
+          "id": "mock-05-paper-2-q093",
+          "number": 93,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "The public’s literacy and the drawings’ artistic merit"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Factory schedules and washing cycles"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Opening hours and admission prices"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Visibility and understood permission"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "stimulus",
+          "stem": "What does ‘read’ in the final sentence imply?",
+          "stimulus_id": "5P",
+          "id": "mock-05-paper-2-q094",
+          "number": 94,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Decipher illegible letters literally"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Follow a fixed tour route"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Interpret social cues"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Consult the published catalogue"
+            }
+          ]
+        },
+        {
+          "topic": "Non-fictional prose",
+          "kind": "stimulus",
+          "stem": "Which is the central argument of the passage?",
+          "stimulus_id": "5P",
+          "id": "mock-05-paper-2-q095",
+          "number": 95,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A physically transparent entrance is always perceived as open."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Visitors cannot respond to small changes in an exhibition."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Advertising depends only on how many drawings can be seen."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Practical access can depend on signs that make permissions clear."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "stimulus",
+          "stem": "What tension is established in the opening couplet?",
+          "stimulus_id": "5V",
+          "id": "mock-05-paper-2-q096",
+          "number": 96,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "A sign still promises activity although the interior shows closure."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "A clock is running while a street is asleep."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The interior contradicts the weather forecast."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Two shopkeepers disagree about a new menu."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "stimulus",
+          "stem": "What does the glass now ‘show’ in place of bread?",
+          "stimulus_id": "5V",
+          "id": "mock-05-paper-2-q097",
+          "number": 97,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Photographs of the previous customers"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Shelves filled with new goods"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "An invisible audience standing inside the shop"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Reflections of outside life"
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "stimulus",
+          "stem": "Why are the walkers ‘thin as ghosts’?",
+          "stimulus_id": "5V",
+          "id": "mock-05-paper-2-q098",
+          "number": 98,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Their transient reflected images suggest an attenuated presence."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "The speaker has forgotten how a reflection works."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "The walkers have entered the bakery to eat."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "They are literal ghosts within the building."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "stimulus",
+          "stem": "What is implied by the ending about the bell?",
+          "stimulus_id": "5V",
+          "id": "mock-05-paper-2-q099",
+          "number": 99,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "It sounds in imagined alternatives rather than in the speaker’s actual scene."
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "It has sounded at the beginning of each stanza."
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "It cannot ring because the poem identifies a broken mechanism."
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "It is rung by one of the couples in the present action."
+            }
+          ]
+        },
+        {
+          "topic": "Poetry",
+          "kind": "stimulus",
+          "stem": "Which best describes the mood?",
+          "stimulus_id": "5V",
+          "id": "mock-05-paper-2-q100",
+          "number": 100,
+          "options": [
+            {
+              "id": "o1",
+              "label": "A",
+              "text": "Excited by a new commercial opening"
+            },
+            {
+              "id": "o2",
+              "label": "B",
+              "text": "Indignant at a public injustice"
+            },
+            {
+              "id": "o3",
+              "label": "C",
+              "text": "Quietly reflective and tinged with loss"
+            },
+            {
+              "id": "o4",
+              "label": "D",
+              "text": "Playful with a celebratory conclusion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
