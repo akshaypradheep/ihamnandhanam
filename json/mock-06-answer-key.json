@@ -1,0 +1,1090 @@
+{
+  "schema_version": "1.0",
+  "mocks": [
+    {
+      "mock_id": "mock-06",
+      "sections": [
+        {
+          "id": "paper-1",
+          "title": "Paper I · General aptitude",
+          "answers": [
+            {
+              "question_id": "mock-06-paper-1-q001",
+              "number": 1,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "480 thousand",
+              "rationale": "210 + 150 + 120 = 480 thousand."
+            },
+            {
+              "question_id": "mock-06-paper-1-q002",
+              "number": 2,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "5:4",
+              "rationale": "150:120 reduces to 5:4."
+            },
+            {
+              "question_id": "mock-06-paper-1-q003",
+              "number": 3,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "140%",
+              "rationale": "Increase = 70 on a base of 50; 70/50 × 100 = 140%."
+            },
+            {
+              "question_id": "mock-06-paper-1-q004",
+              "number": 4,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "165 thousand",
+              "rationale": "(120 + 150 + 180 + 210)/4 = 165 thousand."
+            },
+            {
+              "question_id": "mock-06-paper-1-q005",
+              "number": 5,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Library visits",
+              "rationale": "Increases were 90, 70 and 70 thousand respectively."
+            },
+            {
+              "question_id": "mock-06-paper-1-q006",
+              "number": 6,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Judge evidence against stated criteria"
+            },
+            {
+              "question_id": "mock-06-paper-1-q007",
+              "number": 7,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Diagnostic assessment"
+            },
+            {
+              "question_id": "mock-06-paper-1-q008",
+              "number": 8,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Permit multiple ways to demonstrate understanding"
+            },
+            {
+              "question_id": "mock-06-paper-1-q009",
+              "number": 9,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "A–II, B–I, C–III, D–IV"
+            },
+            {
+              "question_id": "mock-06-paper-1-q010",
+              "number": 10,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Both statements are true."
+            },
+            {
+              "question_id": "mock-06-paper-1-q011",
+              "number": 11,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Systematic sampling"
+            },
+            {
+              "question_id": "mock-06-paper-1-q012",
+              "number": 12,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Nominal"
+            },
+            {
+              "question_id": "mock-06-paper-1-q013",
+              "number": 13,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "reliable but not valid"
+            },
+            {
+              "question_id": "mock-06-paper-1-q014",
+              "number": 14,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "The expected sampling variability of the sample mean"
+            },
+            {
+              "question_id": "mock-06-paper-1-q015",
+              "number": 15,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–IV, B–III, C–II, D–I"
+            },
+            {
+              "question_id": "mock-06-paper-1-q016",
+              "number": 16,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Noise source"
+            },
+            {
+              "question_id": "mock-06-paper-1-q017",
+              "number": 17,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "feedback-informed communication"
+            },
+            {
+              "question_id": "mock-06-paper-1-q018",
+              "number": 18,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A listener interprets an unfamiliar technical term differently"
+            },
+            {
+              "question_id": "mock-06-paper-1-q019",
+              "number": 19,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–III, B–IV, C–II, D–I"
+            },
+            {
+              "question_id": "mock-06-paper-1-q020",
+              "number": 20,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A is false and R is true."
+            },
+            {
+              "question_id": "mock-06-paper-1-q021",
+              "number": 21,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Some editors are not careless readers"
+            },
+            {
+              "question_id": "mock-06-paper-1-q022",
+              "number": 22,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Upamāna"
+            },
+            {
+              "question_id": "mock-06-paper-1-q023",
+              "number": 23,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Circular reasoning"
+            },
+            {
+              "question_id": "mock-06-paper-1-q024",
+              "number": 24,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "All books are novels"
+            },
+            {
+              "question_id": "mock-06-paper-1-q025",
+              "number": 25,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Savyabhicāra"
+            },
+            {
+              "question_id": "mock-06-paper-1-q026",
+              "number": 26,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "48"
+            },
+            {
+              "question_id": "mock-06-paper-1-q027",
+              "number": 27,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "MJPO"
+            },
+            {
+              "question_id": "mock-06-paper-1-q028",
+              "number": 28,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "₹2,016",
+              "rationale": "Five parts are ₹840, so one part is ₹168 and twelve parts total ₹2,016."
+            },
+            {
+              "question_id": "mock-06-paper-1-q029",
+              "number": 29,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "₹1,710",
+              "rationale": "2,000 × 0.90 × 0.95 = ₹1,710."
+            },
+            {
+              "question_id": "mock-06-paper-1-q030",
+              "number": 30,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "60 km/h",
+              "rationale": "150 ÷ 2.5 = 60 km/h."
+            },
+            {
+              "question_id": "mock-06-paper-1-q031",
+              "number": 31,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "53",
+              "rationale": "32 + 16 + 4 + 1 = 53."
+            },
+            {
+              "question_id": "mock-06-paper-1-q032",
+              "number": 32,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Router"
+            },
+            {
+              "question_id": "mock-06-paper-1-q033",
+              "number": 33,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Column B is fixed; the row may change"
+            },
+            {
+              "question_id": "mock-06-paper-1-q034",
+              "number": 34,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Citation index"
+            },
+            {
+              "question_id": "mock-06-paper-1-q035",
+              "number": 35,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–III, B–I, C–II, D–IV"
+            },
+            {
+              "question_id": "mock-06-paper-1-q036",
+              "number": 36,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Montreal Protocol"
+            },
+            {
+              "question_id": "mock-06-paper-1-q037",
+              "number": 37,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "eutrophication"
+            },
+            {
+              "question_id": "mock-06-paper-1-q038",
+              "number": 38,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Composting"
+            },
+            {
+              "question_id": "mock-06-paper-1-q039",
+              "number": 39,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–III, B–IV, C–I, D–II"
+            },
+            {
+              "question_id": "mock-06-paper-1-q040",
+              "number": 40,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Both A and R are true, and R explains A."
+            },
+            {
+              "question_id": "mock-06-paper-1-q041",
+              "number": 41,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "UGC"
+            },
+            {
+              "question_id": "mock-06-paper-1-q042",
+              "number": 42,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Course credits"
+            },
+            {
+              "question_id": "mock-06-paper-1-q043",
+              "number": 43,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A four-year undergraduate option within a flexible, multidisciplinary structure"
+            },
+            {
+              "question_id": "mock-06-paper-1-q044",
+              "number": 44,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A–III, B–I, C–II, D–IV"
+            },
+            {
+              "question_id": "mock-06-paper-1-q045",
+              "number": 45,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "A → B → C → D",
+              "rationale": "The milestones occurred in 1953, 1956, 1968 and 1986, respectively."
+            },
+            {
+              "question_id": "mock-06-paper-1-q046",
+              "number": 46,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "The library made its invitation more accessible and began gathering better evidence."
+            },
+            {
+              "question_id": "mock-06-paper-1-q047",
+              "number": 47,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "The building was closed."
+            },
+            {
+              "question_id": "mock-06-paper-1-q048",
+              "number": 48,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "To measure who visited and learn which channels reached them"
+            },
+            {
+              "question_id": "mock-06-paper-1-q049",
+              "number": 49,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "easy to understand or interpret"
+            },
+            {
+              "question_id": "mock-06-paper-1-q050",
+              "number": 50,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "The inquiry shifted attention from abstract interest to practical barriers to access."
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "title": "Paper II · English (030)",
+          "answers": [
+            {
+              "question_id": "mock-06-paper-2-q001",
+              "number": 1,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Plot"
+            },
+            {
+              "question_id": "mock-06-paper-2-q002",
+              "number": 2,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "volta"
+            },
+            {
+              "question_id": "mock-06-paper-2-q003",
+              "number": 3,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Marlow"
+            },
+            {
+              "question_id": "mock-06-paper-2-q004",
+              "number": 4,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "acknowledges a counterpoint before qualifying the main claim"
+            },
+            {
+              "question_id": "mock-06-paper-2-q005",
+              "number": 5,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "sound-image or form of a sign"
+            },
+            {
+              "question_id": "mock-06-paper-2-q006",
+              "number": 6,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Raja Rao"
+            },
+            {
+              "question_id": "mock-06-paper-2-q007",
+              "number": 7,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "British cultural studies"
+            },
+            {
+              "question_id": "mock-06-paper-2-q008",
+              "number": 8,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "tragedy"
+            },
+            {
+              "question_id": "mock-06-paper-2-q009",
+              "number": 9,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Edward Said"
+            },
+            {
+              "question_id": "mock-06-paper-2-q010",
+              "number": 10,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "the text’s original publication form"
+            },
+            {
+              "question_id": "mock-06-paper-2-q011",
+              "number": 11,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "A–IV, B–I, C–III, D–II"
+            },
+            {
+              "question_id": "mock-06-paper-2-q012",
+              "number": 12,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–III, B–I, C–II, D–IV"
+            },
+            {
+              "question_id": "mock-06-paper-2-q013",
+              "number": 13,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A–IV, B–II, C–III, D–I"
+            },
+            {
+              "question_id": "mock-06-paper-2-q014",
+              "number": 14,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Virginia Woolf"
+            },
+            {
+              "question_id": "mock-06-paper-2-q015",
+              "number": 15,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "phoneme"
+            },
+            {
+              "question_id": "mock-06-paper-2-q016",
+              "number": 16,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "1835"
+            },
+            {
+              "question_id": "mock-06-paper-2-q017",
+              "number": 17,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "production and interpretation of media messages"
+            },
+            {
+              "question_id": "mock-06-paper-2-q018",
+              "number": 18,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Philip Sidney"
+            },
+            {
+              "question_id": "mock-06-paper-2-q019",
+              "number": 19,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "differential and continually deferred"
+            },
+            {
+              "question_id": "mock-06-paper-2-q020",
+              "number": 20,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A dated manuscript draft with changes"
+            },
+            {
+              "question_id": "mock-06-paper-2-q021",
+              "number": 21,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Richard"
+            },
+            {
+              "question_id": "mock-06-paper-2-q022",
+              "number": 22,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "T. S. Eliot"
+            },
+            {
+              "question_id": "mock-06-paper-2-q023",
+              "number": 23,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Charlotte Lucas"
+            },
+            {
+              "question_id": "mock-06-paper-2-q024",
+              "number": 24,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "question_id": "mock-06-paper-2-q025",
+              "number": 25,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A–II, B–IV, C–I, D–III"
+            },
+            {
+              "question_id": "mock-06-paper-2-q026",
+              "number": 26,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "A–III, B–IV, C–I, D–II"
+            },
+            {
+              "question_id": "mock-06-paper-2-q027",
+              "number": 27,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "A–II, B–IV, C–I, D–III"
+            },
+            {
+              "question_id": "mock-06-paper-2-q028",
+              "number": 28,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–IV, B–I, C–II, D–III"
+            },
+            {
+              "question_id": "mock-06-paper-2-q029",
+              "number": 29,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A–II, B–IV, C–III, D–I"
+            },
+            {
+              "question_id": "mock-06-paper-2-q030",
+              "number": 30,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "A–III, B–I, C–II, D–IV"
+            },
+            {
+              "question_id": "mock-06-paper-2-q031",
+              "number": 31,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "A–III, B–I, C–IV, D–II"
+            },
+            {
+              "question_id": "mock-06-paper-2-q032",
+              "number": 32,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A–III, B–IV, C–I, D–II"
+            },
+            {
+              "question_id": "mock-06-paper-2-q033",
+              "number": 33,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A → B → C → D",
+              "rationale": "The dates are 1818, 1847, 1861 and 1925."
+            },
+            {
+              "question_id": "mock-06-paper-2-q034",
+              "number": 34,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "a life account written by its subject"
+            },
+            {
+              "question_id": "mock-06-paper-2-q035",
+              "number": 35,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "use language to complete a meaningful goal"
+            },
+            {
+              "question_id": "mock-06-paper-2-q036",
+              "number": 36,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Yayati"
+            },
+            {
+              "question_id": "mock-06-paper-2-q037",
+              "number": 37,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "accepts much of its preferred meaning but adapts it to local circumstances"
+            },
+            {
+              "question_id": "mock-06-paper-2-q038",
+              "number": 38,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "the verbal organisation of the literary work"
+            },
+            {
+              "question_id": "mock-06-paper-2-q039",
+              "number": 39,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "systems of knowledge and power"
+            },
+            {
+              "question_id": "mock-06-paper-2-q040",
+              "number": 40,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "synthesise relevant scholarship and identify a research gap"
+            },
+            {
+              "question_id": "mock-06-paper-2-q041",
+              "number": 41,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A Doll’s House"
+            },
+            {
+              "question_id": "mock-06-paper-2-q042",
+              "number": 42,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "alliteration"
+            },
+            {
+              "question_id": "mock-06-paper-2-q043",
+              "number": 43,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "a narrator’s grammar with a character’s idiom or viewpoint"
+            },
+            {
+              "question_id": "mock-06-paper-2-q044",
+              "number": 44,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A → B → C → D",
+              "rationale": "Publication dates are 1841, 1929, 1955 and 1963."
+            },
+            {
+              "question_id": "mock-06-paper-2-q045",
+              "number": 45,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "inferred from context beyond the literal wording"
+            },
+            {
+              "question_id": "mock-06-paper-2-q046",
+              "number": 46,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "A → B → C → D",
+              "rationale": "First publication dates are 1935, 1938, 1958 and 1988."
+            },
+            {
+              "question_id": "mock-06-paper-2-q047",
+              "number": 47,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "consent and the shaping of common sense"
+            },
+            {
+              "question_id": "mock-06-paper-2-q048",
+              "number": 48,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A → B → C → D",
+              "rationale": "Publication years are 1765, 1817, 1864 and 1929."
+            },
+            {
+              "question_id": "mock-06-paper-2-q049",
+              "number": 49,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A → D → C → B",
+              "rationale": "The works appeared in 1978, 1988, 1990 and 1994 respectively."
+            },
+            {
+              "question_id": "mock-06-paper-2-q050",
+              "number": 50,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "identify the source and give enough citation detail to locate it"
+            },
+            {
+              "question_id": "mock-06-paper-2-q051",
+              "number": 51,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "soliloquy"
+            },
+            {
+              "question_id": "mock-06-paper-2-q052",
+              "number": 52,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Iambic pentameter"
+            },
+            {
+              "question_id": "mock-06-paper-2-q053",
+              "number": 53,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A Tale of Two Cities"
+            },
+            {
+              "question_id": "mock-06-paper-2-q054",
+              "number": 54,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "The writer examines the meaning of an experience"
+            },
+            {
+              "question_id": "mock-06-paper-2-q055",
+              "number": 55,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Both A and R are true, and R explains A."
+            },
+            {
+              "question_id": "mock-06-paper-2-q056",
+              "number": 56,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "R. K. Narayan"
+            },
+            {
+              "question_id": "mock-06-paper-2-q057",
+              "number": 57,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Both A and R are true, and R explains A."
+            },
+            {
+              "question_id": "mock-06-paper-2-q058",
+              "number": 58,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "the author’s stated intention"
+            },
+            {
+              "question_id": "mock-06-paper-2-q059",
+              "number": 59,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "cultural meaning produced through negotiation and hybridity"
+            },
+            {
+              "question_id": "mock-06-paper-2-q060",
+              "number": 60,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Both statements are true."
+            },
+            {
+              "question_id": "mock-06-paper-2-q061",
+              "number": 61,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "C → A → D → B",
+              "rationale": "The plays premiered in 1879, 1895, 1944 and 1953 respectively."
+            },
+            {
+              "question_id": "mock-06-paper-2-q062",
+              "number": 62,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "A → B → C → D",
+              "rationale": "First publication dates are 1798, 1855, 1922 and 1933."
+            },
+            {
+              "question_id": "mock-06-paper-2-q063",
+              "number": 63,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "A → B → C → D",
+              "rationale": "First publication dates are 1958, 1981, 1997 and 2008."
+            },
+            {
+              "question_id": "mock-06-paper-2-q064",
+              "number": 64,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Both statements are true."
+            },
+            {
+              "question_id": "mock-06-paper-2-q065",
+              "number": 65,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "phonemes"
+            },
+            {
+              "question_id": "mock-06-paper-2-q066",
+              "number": 66,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Statement I is true and Statement II is false."
+            },
+            {
+              "question_id": "mock-06-paper-2-q067",
+              "number": 67,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "How do its production and reception relate to social power?"
+            },
+            {
+              "question_id": "mock-06-paper-2-q068",
+              "number": 68,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Both statements are true."
+            },
+            {
+              "question_id": "mock-06-paper-2-q069",
+              "number": 69,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Both A and R are true, and R explains A."
+            },
+            {
+              "question_id": "mock-06-paper-2-q070",
+              "number": 70,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "bibliographic details and location of an item"
+            },
+            {
+              "question_id": "mock-06-paper-2-q071",
+              "number": 71,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "William Congreve"
+            },
+            {
+              "question_id": "mock-06-paper-2-q072",
+              "number": 72,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "elegy"
+            },
+            {
+              "question_id": "mock-06-paper-2-q073",
+              "number": 73,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "analepsis"
+            },
+            {
+              "question_id": "mock-06-paper-2-q074",
+              "number": 74,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "reasoning that connects evidence to a claim"
+            },
+            {
+              "question_id": "mock-06-paper-2-q075",
+              "number": 75,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Role-play a realistic request in context"
+            },
+            {
+              "question_id": "mock-06-paper-2-q076",
+              "number": 76,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Mulk Raj Anand"
+            },
+            {
+              "question_id": "mock-06-paper-2-q077",
+              "number": 77,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "lived social experience as it is felt and expressed"
+            },
+            {
+              "question_id": "mock-06-paper-2-q078",
+              "number": 78,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "I. A. Richards"
+            },
+            {
+              "question_id": "mock-06-paper-2-q079",
+              "number": 79,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "representation and the conditions under which marginalised subjects are heard"
+            },
+            {
+              "question_id": "mock-06-paper-2-q080",
+              "number": 80,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "refine keywords and combine them with appropriate operators"
+            },
+            {
+              "question_id": "mock-06-paper-2-q081",
+              "number": 81,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "Statement I is true and Statement II is false."
+            },
+            {
+              "question_id": "mock-06-paper-2-q082",
+              "number": 82,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "A is true and R is false."
+            },
+            {
+              "question_id": "mock-06-paper-2-q083",
+              "number": 83,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "Statement I is true and Statement II is false."
+            },
+            {
+              "question_id": "mock-06-paper-2-q084",
+              "number": 84,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "George Orwell"
+            },
+            {
+              "question_id": "mock-06-paper-2-q085",
+              "number": 85,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "varieties of English used in India and shaped by Indian contexts"
+            },
+            {
+              "question_id": "mock-06-paper-2-q086",
+              "number": 86,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "aesthetic experience or relish evoked in a sensitive audience"
+            },
+            {
+              "question_id": "mock-06-paper-2-q087",
+              "number": 87,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "the author’s intention alone fixes a text’s meaning"
+            },
+            {
+              "question_id": "mock-06-paper-2-q088",
+              "number": 88,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Tragedy"
+            },
+            {
+              "question_id": "mock-06-paper-2-q089",
+              "number": 89,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "a speaker addressing a listener in a particular situation"
+            },
+            {
+              "question_id": "mock-06-paper-2-q090",
+              "number": 90,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "James Joyce"
+            },
+            {
+              "question_id": "mock-06-paper-2-q091",
+              "number": 91,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "Whether the crossing could balance safety, floodwater and cost"
+            },
+            {
+              "question_id": "mock-06-paper-2-q092",
+              "number": 92,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "To understand how quickly the stream rose after storms"
+            },
+            {
+              "question_id": "mock-06-paper-2-q093",
+              "number": 93,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "It became more manageable when participants shared evidence and trade-offs."
+            },
+            {
+              "question_id": "mock-06-paper-2-q094",
+              "number": 94,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "choices involving gains and costs that must be balanced"
+            },
+            {
+              "question_id": "mock-06-paper-2-q095",
+              "number": 95,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "A raised span with a removable centre section"
+            },
+            {
+              "question_id": "mock-06-paper-2-q096",
+              "number": 96,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "The timetable curls at one loose nail."
+            },
+            {
+              "question_id": "mock-06-paper-2-q097",
+              "number": 97,
+              "correct_option_id": "o4",
+              "correct_label": "D",
+              "correct_text": "Rain imitates the repeated sound of steps on the road."
+            },
+            {
+              "question_id": "mock-06-paper-2-q098",
+              "number": 98,
+              "correct_option_id": "o1",
+              "correct_label": "A",
+              "correct_text": "companionship or shared waiting"
+            },
+            {
+              "question_id": "mock-06-paper-2-q099",
+              "number": 99,
+              "correct_option_id": "o2",
+              "correct_label": "B",
+              "correct_text": "They briefly make an ordinary wet scene appear luminous."
+            },
+            {
+              "question_id": "mock-06-paper-2-q100",
+              "number": 100,
+              "correct_option_id": "o3",
+              "correct_label": "C",
+              "correct_text": "The empty seat retains a trace of the people who waited there."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

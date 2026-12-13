@@ -1,6 +1,6 @@
 # UGC NET–JRF English mock papers
 
-Five full-length practice papers for English subject code 030, with 750 questions altogether.
+Six full-length practice papers for English subject code 030, with 900 questions altogether.
 
 | Per mock | Questions | Marks | Time |
 |---|---:|---:|---|
@@ -12,10 +12,10 @@ Award 2 marks for a correct answer and 0 for an incorrect or blank response. Eac
 
 ## What’s in the question pack
 
-- `markdown/mock-01.md` through `markdown/mock-05.md` are readable question papers.
-- `json/mock-01.json` through `json/mock-05.json` are UTF-8 exam records. Each file is self-contained.
+- `markdown/mock-01.md` through `markdown/mock-06.md` are readable question papers; each has a separate Markdown answer key.
+- `json/mock-01.json` through `json/mock-06.json` are UTF-8 exam records. Each file is self-contained. Per-mock answer keys are in `json/mock-XX-answer-key.json`.
 - `json/question-paper.schema.json` and `json/answer-key.schema.json` describe the two JSON formats in JSON Schema Draft 2020-12.
-- The companion answer keys are supplied alongside the ZIP. `UGC-NET-JRF_English_Answer_Key.md` is for manual checking. `UGC-NET-JRF_English_Answer_Key.json` is for grading all five mocks.
+- `UGC-NET-JRF_English_Answer_Key.md` and `UGC-NET-JRF_English_Answer_Key.json` contain the combined keys for Mock 01–05. Mock 06 has its own key files beside the question files.
 
 ## Question design
 
@@ -65,7 +65,7 @@ The workflow builds and publishes only the site, question papers and JSON gradin
 4. Validate the companion JSON key against `answer-key.schema.json`. Match `mock_id` to the mock’s `id` and each `question_id` to the question’s `id`. Grade by comparing the saved option `id` with `correct_option_id`. A selected option is unique within its question, so store it with that question’s ID. Key fields such as `rationale` are optional.
 5. Load the answer key to grade the submitted attempt. Use the correct option and any `rationale` for review.
 
-The mock IDs and complete question IDs distinguish each item across all five papers. The displayed `number` starts again at 1 in Paper II. Treat `number` and the displayed option label as presentation fields. For Markdown review, use the supplied option order so its letters line up with the readable key.
+The mock IDs and complete question IDs distinguish each item across all six papers. The displayed `number` starts again at 1 in Paper II. Treat `number` and the displayed option label as presentation fields. For Markdown review, use the supplied option order so its letters line up with the readable key.
 
 ## References for selected items
 
