@@ -36,8 +36,10 @@ button:disabled { cursor: default; opacity: .45; }
 .frame { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
 .topbar { border-bottom: 1px solid var(--line); background: var(--surface); }
 .topbar-inner { display: flex; align-items: center; justify-content: space-between; min-height: 67px; gap: 12px; }
-.brand { display: inline-flex; gap: 10px; align-items: center; color: var(--ink); font-weight: 600; text-decoration: none; }
-.brand strong { color: var(--blue); }
+.brand { display: inline-flex; gap: 10px; align-items: center; color: var(--ink); font-weight: 600; text-decoration: none; min-width: 0; }
+.brand-copy { display: grid; line-height: 1.2; }
+.brand-copy strong { color: var(--blue); }
+.brand-copy small { color: var(--muted); font-size: .76rem; font-weight: 550; }
 .brand-mark { display: grid; place-items: center; width: 32px; height: 32px; color: white; background: var(--blue); border-radius: 7px; font: italic 1.25rem var(--serif); }
 .home-link, .text-link { font-weight: 650; text-underline-offset: .22em; }
 .home-link { font-size: .9rem; }
@@ -182,15 +184,36 @@ dialog p { margin: 7px 0 15px; color: var(--muted); }
   main { padding-top: 25px; }
   .hero, .exam-layout { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 20px; }
-  .exam-header { position: sticky; top: 0; z-index: 1; background: var(--page); padding: 5px 0; }
+  .topbar-inner { min-height: 60px; }
+  .exam-header { position: sticky; top: 0; z-index: 1; background: var(--page); padding: 7px 0; align-items: flex-start; }
+  .exam-header h1 { font-size: clamp(1.55rem, 6vw, 2.2rem); overflow-wrap: anywhere; }
+  .time { flex: 0 0 auto; min-width: 92px; }
+  .paper-tab { flex: 1 1 auto; }
+  .palette { padding: 12px; }
   .palette-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .palette-number { min-height: 38px; }
+  .button { min-height: 44px; }
 }
 
 @media (max-width: 425px) {
+  .frame { width: calc(100% - 24px); }
+  .brand { gap: 8px; }
+  .brand-mark { width: 30px; height: 30px; }
+  .brand-copy strong { font-size: .9rem; }
+  .brand-copy small { font-size: .7rem; }
+  .home-link { font-size: .82rem; }
+  main { padding-bottom: 34px; }
   .hero { padding: 17px; }
   .format { padding: 13px; }
+  .format-row { align-items: flex-start; font-size: .84rem; }
+  .format-row dd { text-align: right; }
   .cards, .matching { grid-template-columns: minmax(0, 1fr); }
+  .exam-header { gap: 8px; }
+  .question { padding: 15px 13px; }
+  .option { grid-template-columns: 16px 19px minmax(0, 1fr); gap: 5px; padding: 11px 9px; }
   .question-actions .button { flex: 1 1 44%; }
   .save-button { margin-left: 0; }
+  .result-hero { align-items: flex-start; }
+  .review-filter { flex-wrap: wrap; }
+  .review-filter select { max-width: 100%; }
 }
